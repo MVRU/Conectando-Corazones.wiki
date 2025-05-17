@@ -1,6 +1,6 @@
 ## 📌 Introducción
 - [Inicio](Home)
-- [Sobre el proyecto](Sobre-el-proyecto-de-carrera)
+- [Sobre el proyecto de carrera](Sobre-el-proyecto-de-carrera)
 
 ## 👥 Roles de usuario
 - [Tipos de usuario](Tipos-de-usuario)
