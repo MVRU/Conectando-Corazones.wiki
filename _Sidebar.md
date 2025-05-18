@@ -7,7 +7,9 @@
 - [Cómo funciona la plataforma](Cómo-funciona-la-plataforma)
 
 ## 📝 Guías de uso
-- [Guías de uso](Guías-de-uso)
+- [Guía para instituciones](Guía-para-instituciones)
+- [Guía para colaboradores](Guía-para-colaboradores)
+- [Guía para administradores](Guía-para-administradores)
 
 ## ❓ Ayuda & FAQ
 - [Preguntas frecuentes (FAQ)](Preguntas-frecuentes-(FAQ))
