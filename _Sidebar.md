@@ -10,6 +10,7 @@
 - [Guía para instituciones](Guía-para-instituciones)
 - [Guía para colaboradores](Guía-para-colaboradores)
 - [Guía para administradores](Guía-para-administradores)
+- [Guía de instalación y ejecución del proyecto](Guía-de-instalación-y-ejecución-del-proyecto)
 
 ## ❓ Ayuda & FAQ
 - [Preguntas frecuentes (FAQ)](Preguntas-frecuentes-(FAQ))
