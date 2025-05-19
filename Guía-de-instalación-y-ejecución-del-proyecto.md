@@ -1,8 +1,8 @@
 # 📌 Índice de la guía
 
-1. [🔧 Instalación de software requerido](#1-🔧-instalación-de-software-requerido)
-2. [🚀 Configurar y ejecutar el backend](#2-🚀-configurar-y-ejecutar-el-backend)
-3. [🌐 Configurar y ejecutar el frontend](#3-🌐-configurar-y-ejecutar-el-frontend)
+1. [🔧 Instalación de software requerido](#1.-🔧-instalación-de-software-requerido)
+2. [🚀 Configurar y ejecutar el backend](#2.-🚀-configurar-y-ejecutar-el-backend)
+3. [🌐 Configurar y ejecutar el frontend](#3.-🌐-configurar-y-ejecutar-el-frontend)
 
 ---
 
