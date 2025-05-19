@@ -1,12 +1,12 @@
 # 📌 Índice de la guía
 
-1. [🔧 Instalación de software requerido](#1.-🔧-instalación-de-software-requerido)
-2. [🚀 Configurar y ejecutar el backend](#2.-🚀-configurar-y-ejecutar-el-backend)
-3. [🌐 Configurar y ejecutar el frontend](#3.-🌐-configurar-y-ejecutar-el-frontend)
+1. [Instalación de software requerido](#1-instalación-de-software-requerido)
+2. [Configurar y ejecutar el backend](#2-configurar-y-ejecutar-el-backend)
+3. [Configurar y ejecutar el frontend](#3-configurar-y-ejecutar-el-frontend)
 
 ---
 
-## 1. 🔧 Instalación de software requerido
+## 1. Instalación de software requerido
 
 
 ### ✅ 1.1 Instalar Visual Studio Code (opcional pero recomendado)
@@ -64,7 +64,7 @@ cd Conectando-Corazones
 
 ---
 
-## 2. 🚀 Configurar y ejecutar el backend
+## 2. Configurar y ejecutar el backend
 
 > 📁 Navegá a la carpeta `/backend` dentro del proyecto clonado.
 
@@ -109,7 +109,7 @@ npm run dev
 
 ---
 
-## 3. 🌐 Configurar y ejecutar el frontend
+## 3. Configurar y ejecutar el frontend
 
 > 📁 Navegá a la carpeta `/frontend` dentro del proyecto.
 
